@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Editor
+.idea/
+.vscode/
+
+# Logs / temp
+*.log
+*.tmp
+*.swp
+
+# Runtime secrets
+.env
+.env.*
+
+# Keep local-only exports out of repo by default
+Sources/assets/tmp/
